@@ -1,3 +1,17 @@
+# STM32CubeIDE OpenOCD：CH347 适配分支
+
+这是 [STMicroelectronics/OpenOCD](https://github.com/STMicroelectronics/OpenOCD) 的 fork，基于 `openocd-cubeide-r6`。此分支[增加了 CH347 接口支持](https://github.com/OpenChipLab/OpenOCD_CH347_STMicroelectronics/commit/e4723dc)。**这是 OpenChipLab 的分支，不是 ST 官方发行版，也不会自动出现在 STM32CubeIDE 安装的 OpenOCD 里。**
+
+- 已有 ST-Link 或只想用 CubeIDE 的标准调试流程：看 [ST 上游仓库](https://github.com/STMicroelectronics/OpenOCD)。
+- 需要评估 CH347：确认运行的是本分支的构建，按实际探头和目标选择接口及目标脚本。先验证连接与器件识别，再做烧录。编译选项、驱动和脚本路径要对应同一构建。
+- 使用或构建 OpenOCD：参考 [OpenOCD 手册](https://openocd.org/doc/html/index.html)。下方保留原始 ST 分支说明及许可信息。
+
+
+[更多 OpenChipLab 工具](https://github.com/OpenChipLab)
+
+
+---
+
 ## STMicroelectronics/OpenOCD
 
 ### 1. Overview
@@ -31,4 +45,3 @@ But check the following boxes before posting an issue:
 For the moment, the Pull Request feature is not deployed. STMicroelectronics is working on a Contributor License Agreement procedure
 
 **Copyright &copy; 2022 STMicroelectronics. All rights reserved.**
-
